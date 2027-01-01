@@ -1,0 +1,227 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: arial;
+    /* width: 100%; */
+
+}
+.free{
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 8px;
+    font-size: 13px;
+
+}
+.titan{
+    font-size: 30px;
+    font-family: georgia,bold ;
+
+}
+nav{
+    display: flex;
+    background-color: rgb(103, 100, 100);
+    color: white;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    padding: 8px;
+   
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+nav ul li a {
+    text-decoration: none;
+    font-size: 17px;
+    color: white;
+}
+.search{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+nav span{
+    padding: 5px;
+    font-size: 30px;
+}
+.hero{
+    width: 100%;
+    height: 450px;
+}
+.hero img{
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+h2{
+    text-align: center;
+    font-size: 40px;
+    margin: 20px;
+    font-family: arial bold;
+}
+section{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+}
+.Category{
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    background-color: burlywood;
+    gap: 12px;
+    min-height: 135px;
+    
+}
+.mens{
+    width: 45%;
+    height: 105px;
+    object-fit: contain;
+}
+.Category img{
+    width: 45%;
+    height: 150px;
+    object-fit: contain;
+}
+.Category h3{
+    font-size: 22px;
+    font-style: italic;
+}
+collection{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+}
+.product{
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+    text-align: center;
+    padding: 15px;
+
+}
+.product img{
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+}
+.product h3{
+    margin: 10px;
+}
+.product p{
+    color: #777;
+    margin: 5px;
+}
+.price{
+    color: black;
+    font-weight: bold;
+    font-size: 17px;
+}
+.rating{
+    color: orange;
+    margin: 10px;
+}
+.cart{
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 11px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.offer img{
+    width: 100%;
+    height: 250px;
+    /* object-fit: cover; */
+    background-size: cover;
+    display: block;
+     margin-top: 20px;
+     cursor: pointer;
+}
+.info{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 35px;
+    background-color: bisque;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    display: block;
+}
+.contact p{
+  text-align: center;
+  justify-content: center;   
+    padding: 50px;
+}
+.about h2{
+    text-align: center;
+}
+.about p{
+    line-height: 1.7;
+    font-style: italic;
+}
+.about button{
+background-color: lightgrey  ;
+font-style: italic;
+}
+.Contact input, .Contact textarea{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+.Contact button{
+    background-color:#d9a34e ;
+    padding: 12px 25px;
+}
+.footer-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+    background-color: black;
+
+}
+footer h3{
+    margin-bottom: 15px;
+    margin-top: 15px;
+    color: white;
+}
+footer p,footer a{
+    text-decoration: none;
+    display: block;
+    margin: 8px 0;
+    font-size: 14px;
+    color: white;
+    font-style: italic;
+
+}
+footer input{
+    padding: 10px;
+    width: 65%;
+}
+footer button{
+    padding: 10px;
+    background: #e8b85c;
+    border: none;
+    cursor: pointer;
+}   
+.copyright{
+    border-top:  1px solid #555;
+    text-align: center;
+    font-style: italic;
+    padding-top: 20px;
+    color: white;
+    font-size: 15px;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: black;
+}
